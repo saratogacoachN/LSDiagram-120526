@@ -85,7 +85,7 @@ async function guideResponse(request) {
   async function respondWithRange(fullResponse) {
     if (!rangeHeader) return fullResponse;
 
-    const match = /^bytes=(\\d*)-(\\d*)$/i.exec(rangeHeader.trim());
+    const match = /^bytes=(\d*)-(\d*)$/i.exec(rangeHeader.trim());
     if (!match) return fullResponse;
 
     const data = await fullResponse.arrayBuffer();
