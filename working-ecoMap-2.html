@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Our Stories Across Generations — v20</title>
+<title>Our Stories Across Generations — v1.0.1</title>
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 
 <link rel="manifest" href="./manifest.json">
@@ -10891,48 +10891,14 @@ if (lsLB && lsLF) {
     });
   }
 
-  // Always derive the displayed version from the current service-worker script.
+  // Official application version. Keep this in sync with CURRENT_APP_VERSION
+  // in api/validate.php. The service-worker cache version is separate.
   (function() {
+    var APP_VERSION = '1.0.1';
     window.addEventListener('DOMContentLoaded', function() {
-      var badge = document.getElementById('app-version-badge');
-      var currentTitle = document.title || '';
-      var titleRegex = /\b(v?)(\d+(?:\.\d+)*)/i;
-
-      function updateDisplay(ver) {
-        if (!ver) return;
-        var finalVersion = /^v/i.test(ver) ? ver : 'v' + ver;
-        if (badge) { var versionText = document.getElementById('app-version-text'); if (versionText) versionText.textContent = finalVersion; }
-        var displayVer = finalVersion.replace(/^v/i, '');
-        if (titleRegex.test(currentTitle)) {
-          document.title = currentTitle.replace(titleRegex, function(match, prefix) {
-            return (prefix || '') + displayVer;
-          });
-        }
-      }
-
-      var versionKey = 'osag-final-test-cache-version';
-      fetch('./service-worker.js', { cache: 'no-store' })
-        .then(function(response) {
-          if (!response.ok) throw new Error('Could not read service-worker.js');
-          return response.text();
-        })
-        .then(function(source) {
-          var match = source.match(/(?:const|let|var)\s+CACHE_NAME\s*=\s*(['"])(.*?)\1/);
-          if (!match || !match[2] || match[2].indexOf('$' + '{') !== -1) {
-            throw new Error('Could not identify the service-worker cache version');
-          }
-          var versionMatch = match[2].match(/(v\d+(?:\.\d+)*)/i);
-          if (!versionMatch) throw new Error('No version found in cache name');
-          try { localStorage.setItem(versionKey, versionMatch[1]); } catch (e) {}
-          updateDisplay(versionMatch[1]);
-        })
-        .catch(function(err) {
-          try {
-            var savedVersion = localStorage.getItem(versionKey);
-            if (savedVersion) updateDisplay(savedVersion);
-          } catch (e) {}
-          console.warn('Could not refresh PWA version display:', err);
-        });
+      var versionText = document.getElementById('app-version-text');
+      if (versionText) versionText.textContent = 'v' + APP_VERSION;
+      document.title = 'Our Stories Across Generations — v' + APP_VERSION;
     });
   })();
 
