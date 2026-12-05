@@ -1,0 +1,112 @@
+[22-Nov-2026 23:57:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ensurePurchasesSchema() in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php on line 101
+[22-Nov-2026 23:58:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ensurePurchasesSchema() in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php on line 101
+[23-Nov-2026 00:28:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function ensurePurchasesSchema() in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dh6ythwu83vq/public_html/offlinePWA-final-test/api/capture.php on line 101
+[23-Nov-2026 01:03:32 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 01:03:32 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 01:03:34 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 01:03:34 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 01:03:34 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 01:03:35 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 01:03:35 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 01:03:36 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 01:03:36 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 01:03:36 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:17 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 14:56:17 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 14:56:18 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:18 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:18 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:19 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 14:56:19 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 14:56:19 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:19 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 14:56:19 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:07:58 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:07:58 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:07:58 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:07:58 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:07:58 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:07:59 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:07:59 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:08:00 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:08:00 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:08:00 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:55 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:10:55 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:10:56 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:56 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:56 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:57 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:10:57 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:10:57 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:57 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:10:57 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:32 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:11:32 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:11:33 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:48 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:19:48 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:19:49 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:49 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:49 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:50 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:19:50 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:19:51 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:51 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:19:51 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:14 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:23:14 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:23:14 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:14 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:14 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:15 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[23-Nov-2026 15:23:15 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[23-Nov-2026 15:23:16 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:16 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[23-Nov-2026 15:23:16 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:26 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[28-Nov-2026 01:00:26 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[28-Nov-2026 01:00:27 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:27 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:27 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:28 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[28-Nov-2026 01:00:28 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[28-Nov-2026 01:00:29 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:29 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:00:29 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:51 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[28-Nov-2026 01:07:51 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[28-Nov-2026 01:07:52 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:52 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:52 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:52 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[28-Nov-2026 01:07:52 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[28-Nov-2026 01:07:53 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:53 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[28-Nov-2026 01:07:53 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:16 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[02-Dec-2026 16:24:16 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[02-Dec-2026 16:24:16 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:16 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:16 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:18 UTC] PHP Warning:  Constant MEMBERSHIP_DIR_NAME already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 15
+[02-Dec-2026 16:24:18 UTC] PHP Warning:  Constant MEMBERSHIP_DIR already defined in /home/dh6ythwu83vq/public_html/blog/wp-content/plugins/armember/armember.php on line 16
+[02-Dec-2026 16:24:19 UTC] PHP Warning:  Constant WP_DEBUG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:19 UTC] PHP Warning:  Constant WP_DEBUG_LOG already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
+[02-Dec-2026 16:24:19 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /home/dh6ythwu83vq/public_html/blog/wp-config.php on line 240
