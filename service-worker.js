@@ -1,7 +1,7 @@
 // Service Worker for the licensed Our Stories Across Generations app.
 // Cache cleanup is restricted to this app's own versioned production caches.
 
-const CACHE_NAME = 'OSAG-final-test-v33';
+const CACHE_NAME = 'OSAG-final-test-v34';
 const CACHE_PREFIX = 'OSAG-final-test-';
 
 const ASSETS_TO_CACHE = [
